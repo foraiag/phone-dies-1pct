@@ -2,10 +2,7 @@
 
 import os
 
-LINE = (
-    "My phone at 1% lasts longer than my motivation at 100% — "
-    "it just needs everyone to stop touching it."
-)
+LINE = "At 1%, my phone becomes honest: no apps, no camera, just a tiny glowing countdown to becoming a very expensive coaster."
 MAX_CHARS = 140
 
 
